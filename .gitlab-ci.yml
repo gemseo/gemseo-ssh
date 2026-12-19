@@ -3,7 +3,7 @@ include:
   - remote: "https://gitlab.com/gemseo/dev/ci-includes/-/raw/5/main.yml"
 
 services:
-  - name: docker:dind
+  - name: docker:dind@sha256:2e5afaf0dca61bfd7da2939d4d446772b9fdcd2f9da0d18a4613d4a454dfb30c
     # explicitly disable tls to avoid docker startup interruption
     command: ["--tls=false"]
 
